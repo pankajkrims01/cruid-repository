@@ -10,7 +10,7 @@ class Post extends Model
     use HasFactory;
 
     /**
-     * The table associated with the model (optional if table name = plural of model).
+     * pppppppppppp The table associated with the model (optional if table name = plural of model).
      */
     protected $table = 'posts';
     /**
